@@ -92,3 +92,25 @@ footer .contact-photo img{display:block;width:100%;height:auto;object-fit:contai
 footer .footer-links{grid-column:1}
 footer .copyright{grid-column:1 / -1}
 @media(max-width:680px){footer .shell{grid-template-columns:minmax(0,1fr)}footer .contact-photo{grid-column:1;grid-row:auto;justify-self:start;max-width:180px}footer .footer-links{grid-column:1}#senior-design .mopec-media-pair{grid-template-columns:1fr}}
+
+/* Mopec case study only */
+.mopec-case .mopec-media-pair{align-items:stretch;gap:0}
+.mopec-case .clinical-player{position:relative;aspect-ratio:16/9;min-width:0;overflow:hidden;background:transparent}
+.mopec-case .clinical-player video{display:block;width:100%;height:100%;object-fit:contain;background:#171719}
+.mopec-case .clinical-cover{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;background:transparent}
+.mopec-case .clinical-blur{position:absolute;inset:-20px;background:linear-gradient(110deg,#a8bbc9 0 20%,#e2d8cf 20% 80%,#b8c5cd 80%);filter:blur(18px);opacity:.85}
+.mopec-case .clinical-message{position:relative;text-align:center;padding:18px;max-width:90%;color:#252525;background:rgba(250,248,241,.9)}
+.mopec-case .clinical-message strong{font:clamp(24px,3vw,38px)/1.1 var(--display)}
+.mopec-case .clinical-message p{font-size:13px;margin:10px 0 16px}
+.mopec-case .clinical-message .btn{white-space:normal;color:#252525;border-color:#252525;background:transparent;cursor:pointer}
+.mopec-case .clinical-player.revealed .clinical-cover{display:none}
+.mopec-case .notebook-grid{align-items:start}
+.mopec-case .notebook-warning{margin:0;min-width:0}
+.mopec-case .workflow-lead{max-width:76ch}
+.mopec-case .specimen-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin:26px 0}
+.mopec-case .specimen-flow article{min-width:0;border-top:5px solid var(--step-color);padding-top:12px}
+.mopec-case .specimen-flow svg{display:block;width:100%;height:auto;margin:12px 0}
+.mopec-case .specimen-flow h3{font-size:clamp(25px,3vw,38px);margin:8px 0}
+.mopec-case .specimen-flow p{font-size:.9em;margin:8px 0 16px}
+.mopec-case .specimen-flow small{display:block;border-top:1px dashed currentColor;padding-top:10px;font-size:.75em}
+@media(max-width:680px){.mopec-case .specimen-flow{grid-template-columns:1fr}.mopec-case .clinical-player{aspect-ratio:16/10}.mopec-case .clinical-message{padding:10px}.mopec-case .clinical-message .btn{font-size:18px}}
