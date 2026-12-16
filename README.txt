@@ -1,1 +1,0 @@
-BRAND NEW ITERATION: Presence Garden. Presence Plant-inspired editorial/product-deck visual language, image-first layout, playful Y2K/personal-site details, original borderless photo wall, much less UI/terminal styling.
